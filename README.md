@@ -42,7 +42,7 @@ Kalau foto diganti, sesuaikan `heroImage`, `panenImage`, dan array `GALLERY` di 
 - [Pedagang memotong ikan lele di Pasar Tanjung](https://commons.wikimedia.org/wiki/File:Pedagang_memotong_ikan_lele_di_Pasar_Tanjung.jpg) — Astari28, CC BY 4.0
 - [Pond Catfish Seller 1](https://commons.wikimedia.org/wiki/File:Pond_Catfish_Seller_1.jpg) — ChisomAchukwu, CC BY-SA 4.0
 
-Kredit juga ditampilkan otomatis di bagian bawah footer (`PHOTO_CREDITS` di `store.ts`).
+Kredit foto juga tersimpan di `PHOTO_CREDITS` (`src/data/store.ts`). Tampilan teks kreditnya di footer sedang **dikomentari** di `src/components/Footer.tsx` (tidak dihapus) — aktifkan lagi kalau suatu saat perlu ditampilkan.
 
 ## Deploy ke Vercel
 1. Upload folder ini ke repository GitHub kamu.

@@ -2,7 +2,8 @@
 
 import Image from "next/image";
 import { ArrowUp, ArrowUpRight, Clock, Instagram, MapPin, MessageCircle } from "lucide-react";
-import { PHOTO_CREDITS, STORE_CONFIG } from "@/data/store";
+// Kredit foto (PHOTO_CREDITS) sengaja tidak dipakai dulu — baris kredit di footer sedang dikomentari.
+import { STORE_CONFIG } from "@/data/store";
 import Reveal from "@/components/Reveal";
 
 interface FooterProps {
@@ -132,13 +133,14 @@ export default function Footer({ onQuickOrder }: FooterProps) {
           </div>
         </Reveal>
 
-        {/* Bawah: copyright + kredit foto + scroll to top */}
+        {/* Bawah: copyright + scroll to top */}
         <div className="pt-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="space-y-1.5">
             <p className="text-xs sm:text-sm text-canvas/50">
               © {new Date().getFullYear()} {STORE_CONFIG.brandName}.{" "}
               {STORE_CONFIG.locationAddress}.
             </p>
+            {/* Kredit foto disembunyikan sementara — jangan dihapus, aktifkan lagi kalau perlu tampil.
             <p className="text-[11px] leading-relaxed text-canvas/35">
               Foto:{" "}
               {PHOTO_CREDITS.map((credit, index) => (
@@ -156,6 +158,7 @@ export default function Footer({ onQuickOrder }: FooterProps) {
                 </span>
               ))}
             </p>
+            */}
           </div>
 
           <button
