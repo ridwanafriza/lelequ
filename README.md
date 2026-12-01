@@ -1,6 +1,6 @@
 # LELEQU — Storefront Lele Segar
 
-Landing page modern bergaya Soft Bento UI untuk pemesanan lele segar langsung ke WhatsApp.
+Landing page pemesanan lele segar langsung ke WhatsApp. Dibangun dengan Next.js 14 (App Router) + Tailwind CSS.
 
 ## Cara Menjalankan di Lokal
 1. Ekstrak folder ini.
@@ -11,8 +11,36 @@ Landing page modern bergaya Soft Bento UI untuk pemesanan lele segar langsung ke
 ## Cara Ubah Nomor WA, Instagram, Harga & Alamat
 Buka file `src/data/store.ts` lalu ubah nilai pada objek `STORE_CONFIG`. Semua perubahan akan otomatis diterapkan di seluruh halaman.
 
-## Cara Ganti Foto Produk
-Simpan foto lele/kolam kamu di folder `public/images/lele-hero.svg` (atau format `.jpg`/`.png`), lalu sesuaikan path `heroImage` di `src/data/store.ts`.
+Saat ini kontak yang terpasang:
+- WhatsApp: `0858 1561 7098` → `wa.me/6285815617098`
+- Instagram: [@lelequ.ofc](https://www.instagram.com/lelequ.ofc)
+- Lokasi: Desa Sumberejo, Kec. Maospati, Kab. Magetan, Jawa Timur
+
+## Logo
+Logo dipakai di header (bisa diklik, kembali ke atas) dan di footer.
+
+- File: `public/images/lelequ-logo.png`
+- Kalau punya file logo baru, timpa file tersebut (disarankan PNG transparan, persegi, minimal 512×512). Tidak perlu ubah kode.
+
+## Foto
+Semua foto tersimpan di `public/images/` dan dipakai lewat `store.ts`:
+
+| File | Dipakai untuk |
+| --- | --- |
+| `hero-lele.jpg` | Latar hero |
+| `panen-lele.jpg` | Kartu foto di bawah panel pemesanan |
+| `kolam-lele.jpg`, `pakan-lele.jpg`, `lele-bersih.jpg` | Strip foto keunggulan |
+
+Kalau foto diganti, sesuaikan `heroImage`, `panenImage`, dan array `GALLERY` di `src/data/store.ts`.
+
+### Kredit foto (lisensi bebas)
+- [Catfish feeding frenzy](https://www.flickr.com/photos/24556804@N04/3987170370) — Tim Rodenberg, CC BY 2.0
+- [Catfish Feeding Frenzy](https://www.flickr.com/photos/63669472@N00/2313877194) — eekim, CC BY 2.0
+- [Catfish Pond](https://www.flickr.com/photos/41464593@N02/5089429581) — USFWS/Southeast, CC BY 2.0
+- [Pedagang memotong ikan lele di Pasar Tanjung](https://commons.wikimedia.org/wiki/File:Pedagang_memotong_ikan_lele_di_Pasar_Tanjung.jpg) — Astari28, CC BY 4.0
+- [Pond Catfish Seller 1](https://commons.wikimedia.org/wiki/File:Pond_Catfish_Seller_1.jpg) — ChisomAchukwu, CC BY-SA 4.0
+
+Kredit juga ditampilkan otomatis di bagian bawah footer (`PHOTO_CREDITS` di `store.ts`).
 
 ## Deploy ke Vercel
 1. Upload folder ini ke repository GitHub kamu.

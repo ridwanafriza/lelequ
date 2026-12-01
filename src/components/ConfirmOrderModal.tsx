@@ -41,7 +41,7 @@ export default function ConfirmOrderModal({
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-3">
-          <div className="w-10 h-10 rounded-[10px] bg-[#efe9de] text-ink-soft flex items-center justify-center">
+          <div className="w-10 h-10 rounded-[10px] bg-accent-soft text-accent flex items-center justify-center">
             <MessageCircle className="w-4 h-4" strokeWidth={1.5} />
           </div>
           <button

@@ -1,9 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import { ArrowUp, ArrowUpRight, Clock, Instagram, MapPin, MessageCircle } from "lucide-react";
-import { STORE_CONFIG } from "@/data/store";
+import { PHOTO_CREDITS, STORE_CONFIG } from "@/data/store";
 import Reveal from "@/components/Reveal";
-import RippleMark from "@/components/RippleMark";
 
 interface FooterProps {
   onQuickOrder: () => void;
@@ -51,7 +51,14 @@ export default function Footer({ onQuickOrder }: FooterProps) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 pb-14">
             {/* Kiri: headline + CTA */}
             <div className="lg:col-span-6 space-y-6">
-              <RippleMark className="w-8 h-8 text-canvas/70" />
+              <Image
+                src={STORE_CONFIG.logo}
+                alt={`Logo ${STORE_CONFIG.brandName}`}
+                width={64}
+                height={64}
+                unoptimized
+                className="w-14 h-14 rounded-full"
+              />
 
               <h2 className="text-3xl sm:text-4xl font-medium leading-[1.2] max-w-md">
                 Butuh lele segar hari ini? Langsung deal.
@@ -125,18 +132,37 @@ export default function Footer({ onQuickOrder }: FooterProps) {
           </div>
         </Reveal>
 
-        {/* Bawah: copyright + scroll to top */}
-        <div className="pt-6 border-t border-white/10 flex items-center justify-between gap-4">
-          <p className="text-xs sm:text-sm text-canvas/50">
-            © {new Date().getFullYear()} {STORE_CONFIG.brandName}.{" "}
-            {STORE_CONFIG.locationName}.
-          </p>
+        {/* Bawah: copyright + kredit foto + scroll to top */}
+        <div className="pt-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="space-y-1.5">
+            <p className="text-xs sm:text-sm text-canvas/50">
+              © {new Date().getFullYear()} {STORE_CONFIG.brandName}.{" "}
+              {STORE_CONFIG.locationAddress}.
+            </p>
+            <p className="text-[11px] leading-relaxed text-canvas/35">
+              Foto:{" "}
+              {PHOTO_CREDITS.map((credit, index) => (
+                <span key={credit.url}>
+                  {index > 0 && " · "}
+                  <a
+                    href={credit.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline decoration-canvas/25 underline-offset-2 hover:text-canvas/70"
+                  >
+                    {credit.label}
+                  </a>{" "}
+                  ({credit.license})
+                </span>
+              ))}
+            </p>
+          </div>
 
           <button
             type="button"
             onClick={scrollToTop}
             aria-label="Kembali ke atas"
-            className="w-10 h-10 rounded-[10px] border border-white/15 hover:bg-white/10 flex items-center justify-center transition-colors cursor-pointer"
+            className="w-10 h-10 rounded-[10px] border border-white/15 hover:bg-white/10 flex items-center justify-center transition-colors cursor-pointer self-start sm:self-auto"
           >
             <ArrowUp className="w-4 h-4" strokeWidth={1.5} />
           </button>

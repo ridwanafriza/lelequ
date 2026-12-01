@@ -17,17 +17,51 @@ export const STORE_CONFIG = {
   priceNote: "Harga menyesuaikan ukuran & jumlah pesanan lewat deal WhatsApp.",
   productName: "Lele Konsumsi Segar",
   productSpec: "Isi rata-rata 7–9 ekor/kg • Panen harian",
-  heroImage: "/images/lele-scene.svg",
-  // Ganti data dummy di bawah ini dengan kontak & lokasi asli kamu
-  whatsappNumber: "6281234567890", // Format internasional tanpa tanda + atau 0 di depan
-  whatsappDisplay: "+62 812-3456-7890",
-  instagramHandle: "@lelequ.id",
-  instagramUrl: "https://instagram.com/lelequ.id",
-  locationName: "Kolam Budi Daya LELEQU",
-  locationAddress: "Jl. Raya Desa Makmur No. 12, Kec. Kebonsari, Kab. Madiun",
-  mapsUrl: "https://maps.google.com/?q=Madiun",
+  logo: "/images/lelequ-logo.png",
+  heroImage: "/images/hero-lele.jpg",
+  panenImage: "/images/panen-lele.jpg",
+  // Kontak & lokasi asli
+  whatsappNumber: "6285815617098", // Format internasional tanpa tanda + atau 0 di depan
+  whatsappDisplay: "0858 1561 7098",
+  instagramHandle: "@lelequ.ofc",
+  instagramUrl: "https://www.instagram.com/lelequ.ofc",
+  locationName: "Kolam LELEQU — Desa Sumberejo",
+  locationAddress: "Desa Sumberejo, Kec. Maospati, Kab. Magetan, Jawa Timur",
+  mapsUrl:
+    "https://www.google.com/maps/search/?api=1&query=Desa+Sumberejo+Kec.+Maospati+Kab.+Magetan+Jawa+Timur",
   operatingHours: "Setiap Hari • 06.00 – 20.00 WIB",
 };
+
+/** Kredit foto berlisensi bebas — ditampilkan kecil di footer. */
+export const PHOTO_CREDITS = [
+  { label: "Tim Rodenberg", license: "CC BY 2.0", url: "https://www.flickr.com/photos/24556804@N04/3987170370" },
+  { label: "eekim", license: "CC BY 2.0", url: "https://www.flickr.com/photos/63669472@N00/2313877194" },
+  { label: "USFWS/Southeast", license: "CC BY 2.0", url: "https://www.flickr.com/photos/41464593@N02/5089429581" },
+  { label: "Astari28", license: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Pedagang_memotong_ikan_lele_di_Pasar_Tanjung.jpg" },
+  { label: "ChisomAchukwu", license: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Pond_Catfish_Seller_1.jpg" },
+];
+
+/** Foto dokumentasi kolam & ikan — dipakai di strip keunggulan. */
+export const GALLERY = [
+  {
+    src: "/images/kolam-lele.jpg",
+    alt: "Kolam budidaya lele LELEQU saat senja",
+    caption: "Kolam sendiri",
+    note: "Air diganti berkala, tidak diberi pakan limbah",
+  },
+  {
+    src: "/images/pakan-lele.jpg",
+    alt: "Lele berebut pelet saat diberi makan di kolam",
+    caption: "Pakan pelet",
+    note: "Diberi makan terjadwal, ikan aktif dan sehat",
+  },
+  {
+    src: "/images/lele-bersih.jpg",
+    alt: "Pedagang memotong ikan lele di pasar",
+    caption: "Dipotong sesuai pesanan",
+    note: "Mau hidup, bersih, atau filet — tinggal bilang",
+  },
+];
 
 export const HIGHLIGHTS = [
   {
@@ -67,26 +101,26 @@ export const TESTIMONIALS = [
     quote:
       "Awalnya ragu beli online, ternyata sampai rumah ikannya masih pada hidup. Ditimbang juga di depan saya.",
     name: "Pak Slamet",
-    role: "Warung Sate — Kebonsari",
+    role: "Warung Sate — Maospati",
   },
   {
     quote:
       "Langganan buat katering tiap pagi. Chat H-1, pagi sudah diantar sebelum jam masak. Belum pernah telat sekalipun.",
     name: "Bu Rina",
-    role: "Katering Bu Rina — Dagangan",
+    role: "Katering Bu Rina — Magetan Kota",
   },
   {
     quote:
       "Pesanan 3 kg buat acara RT. Dipotong bersih, tidak bau tanah, dan harganya sesuai yang disepakati di chat.",
     name: "Mas Dimas",
-    role: "Pelanggan Rumahan — Sawahan",
+    role: "Pelanggan Rumahan — Barat",
   },
 ];
 
 export const FAQ_ITEMS = [
   {
     q: "Bisa antar ke mana saja?",
-    a: "Antar untuk Madiun kota dan sekitarnya (Kebonsari, Dagangan, Sawahan, dan sekitar). Luar kota bisa dikirim lewat ekspedisi hewan atau dijemput langsung di kolam — chat dulu untuk cek ketersediaan.",
+    a: "Antar untuk Magetan kota dan sekitarnya (Maospati, Barat, Panekan, Karas, dan sekitar). Luar kota bisa dikirim lewat ekspedisi hewan atau dijemput langsung di kolam — chat dulu untuk cek ketersediaan.",
   },
   {
     q: "Minimal pesanan berapa?",

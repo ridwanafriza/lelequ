@@ -38,7 +38,7 @@ export default function Testimonials() {
                 <figcaption className="flex items-center gap-3 border-t border-ink/10 pt-4">
                   <span
                     aria-hidden
-                    className="w-9 h-9 rounded-full bg-[#efe9de] text-ink-soft flex items-center justify-center text-xs font-medium shrink-0"
+                    className="w-9 h-9 rounded-full bg-accent-soft text-accent flex items-center justify-center text-xs font-medium shrink-0"
                   >
                     {initials(item.name)}
                   </span>
