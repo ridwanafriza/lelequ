@@ -17,10 +17,12 @@ Saat ini kontak yang terpasang:
 - Lokasi: Desa Sumberejo, Kec. Maospati, Kab. Magetan, Jawa Timur
 
 ## Logo
-Logo dipakai di header (bisa diklik, kembali ke atas) dan di footer.
+Logo dipakai di header (bisa diklik, kembali ke atas), di footer, dan sebagai **ikon tab browser (favicon)** supaya bukan segitiga Vercel lagi.
 
-- File: `public/images/lelequ-logo.png`
-- Kalau punya file logo baru, timpa file tersebut (disarankan PNG transparan, persegi, minimal 512×512). Tidak perlu ubah kode.
+- File logo utama: `public/images/lelequ-logo.png`
+- Ikon tab: `src/app/favicon.ico`, `src/app/icon.png`, `src/app/apple-icon.png` (otomatis dibaca Next.js, tidak perlu daftar di mana pun)
+
+Kalau punya file logo baru, regenerate tiga file ikon di `src/app/` dari logo baru (atau minta saya), dan timpa `public/images/lelequ-logo.png`. Disarankan PNG transparan, persegi, minimal 512×512.
 
 ## Foto
 Semua foto tersimpan di `public/images/` dan dipakai lewat `store.ts`:
