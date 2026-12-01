@@ -104,6 +104,35 @@ input[type="range"].lele-range::-moz-range-track {
   background: rgba(244, 240, 230, 0.18);
 }
 
+/* Drawer menu di layar kecil: geser masuk dari kanan, backdrop menyala pelan */
+.drawer-backdrop {
+  animation: fade-in 0.25s ease both;
+}
+
+.drawer-panel {
+  animation: drawer-in 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes drawer-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0.4;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
 /* Entrance tunggal: rise pendek, halus */
 .reveal {
   opacity: 0;
@@ -127,5 +156,10 @@ input[type="range"].lele-range::-moz-range-track {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+
+  .drawer-backdrop,
+  .drawer-panel {
+    animation: none;
   }
 }
