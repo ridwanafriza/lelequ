@@ -167,7 +167,7 @@ export default function Navbar({ onQuickOrder }: NavbarProps) {
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-1.5 rounded-[10px] bg-ink px-4 py-3 text-sm font-medium text-canvas hover:bg-[#0d1119] transition-colors"
               >
-                WhatsApp {STORE_CONFIG.whatsappDisplay}
+                WhatsApp
                 <ArrowUpRight className="w-4 h-4" strokeWidth={1.5} />
               </a>
               <div className="flex items-center gap-4">
