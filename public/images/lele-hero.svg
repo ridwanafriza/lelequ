@@ -1,0 +1,42 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5E7EB"/>
+      <stop offset="100%" stop-color="#D1D5DB"/>
+    </linearGradient>
+    <radialGradient id="ripple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#9CA3AF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fishBody" x1="200" y1="240" x2="620" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F2937"/>
+      <stop offset="55%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+  <circle cx="400" cy="300" r="240" fill="url(#ripple)"/>
+  <circle cx="400" cy="300" r="185" stroke="#9CA3AF" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="400" cy="300" r="130" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="1"/>
+  <!-- Stylized minimal catfish silhouette -->
+  <g transform="translate(0, -15)">
+    <!-- Tail fin -->
+    <path d="M565 295 C615 255, 645 265, 635 298 C645 332, 615 342, 565 305 Z" fill="#1F2937"/>
+    <!-- Dorsal fin -->
+    <path d="M310 262 C390 245, 495 258, 560 292 L320 282 Z" fill="#374151"/>
+    <!-- Main body -->
+    <path d="M185 300 C185 265, 255 252, 345 262 C445 273, 520 286, 575 300 C520 316, 445 330, 345 336 C255 341, 185 332, 185 300 Z" fill="url(#fishBody)"/>
+    <!-- Belly highlight -->
+    <path d="M210 312 C270 326, 370 328, 480 312 C390 335, 275 335, 210 312 Z" fill="#9CA3AF" fill-opacity="0.45"/>
+    <!-- Pectoral fin -->
+    <path d="M265 312 C285 342, 315 345, 325 322 Z" fill="#111827"/>
+    <!-- Whiskers (kumis lele) -->
+    <path d="M192 294 C155 275, 130 282, 118 296" stroke="#1F2937" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M190 304 C150 312, 125 328, 115 345" stroke="#1F2937" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M198 312 C170 328, 152 342, 146 355" stroke="#374151" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Eye -->
+    <circle cx="222" cy="292" r="5" fill="#F9FAFB"/>
+    <circle cx="221" cy="292" r="2.5" fill="#111827"/>
+  </g>
+  <text x="400" y="535" text-anchor="middle" fill="#6B7280" font-family="system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="2">LELEQU • PANEN SEGAR HARIAN</text>
+</svg>

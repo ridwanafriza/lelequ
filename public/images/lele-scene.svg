@@ -1,0 +1,95 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="water" x1="800" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f4ee"/>
+      <stop offset="0.1" stop-color="#ece7da"/>
+      <stop offset="0.24" stop-color="#c2c8ab"/>
+      <stop offset="0.5" stop-color="#93a06e"/>
+      <stop offset="0.78" stop-color="#6b7750"/>
+      <stop offset="1" stop-color="#49522f"/>
+    </linearGradient>
+    <radialGradient id="pool" cx="0" cy="0" r="1" gradientTransform="translate(1150 520) rotate(90) scale(260 480)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c9d2a4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#c9d2a4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="deep" cx="0" cy="0" r="1" gradientTransform="translate(800 900) rotate(90) scale(300 900)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3a4226" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3a4226" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Air kolam: kabut pagi hangat di atas, hijau coklat makin pekat ke bawah -->
+  <rect width="1600" height="900" fill="url(#water)"/>
+  <ellipse cx="1150" cy="520" rx="480" ry="260" fill="url(#pool)"/>
+  <rect y="600" width="1600" height="300" fill="url(#deep)"/>
+
+  <!-- Pantulan cahaya pagi di permukaan (sisi kiri, ruang tenang) -->
+  <g fill="#f7f4ee">
+    <ellipse cx="300" cy="336" rx="130" ry="4" fill-opacity="0.5"/>
+    <ellipse cx="540" cy="392" rx="86" ry="3" fill-opacity="0.4"/>
+    <ellipse cx="210" cy="430" rx="70" ry="3" fill-opacity="0.3"/>
+    <ellipse cx="620" cy="330" rx="54" ry="2.5" fill-opacity="0.35"/>
+    <ellipse cx="430" cy="470" rx="96" ry="3" fill-opacity="0.22"/>
+    <ellipse cx="160" cy="530" rx="60" ry="2.5" fill-opacity="0.18"/>
+    <ellipse cx="700" cy="452" rx="44" ry="2" fill-opacity="0.25"/>
+  </g>
+
+  <!-- Riak utama saat lele naik ke permukaan -->
+  <g fill="none" stroke="#f7f4ee">
+    <ellipse cx="1190" cy="565" rx="70" ry="26" stroke-opacity="0.6" stroke-width="2.5"/>
+    <ellipse cx="1190" cy="565" rx="145" ry="54" stroke-opacity="0.42" stroke-width="2.5"/>
+    <ellipse cx="1190" cy="565" rx="235" ry="88" stroke-opacity="0.28" stroke-width="2"/>
+    <ellipse cx="1190" cy="565" rx="340" ry="127" stroke-opacity="0.17" stroke-width="2"/>
+    <ellipse cx="1190" cy="565" rx="460" ry="172" stroke-opacity="0.1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Riak kecil lain -->
+  <g fill="none" stroke="#f7f4ee">
+    <ellipse cx="520" cy="706" rx="56" ry="21" stroke-opacity="0.32" stroke-width="2"/>
+    <ellipse cx="520" cy="706" rx="112" ry="42" stroke-opacity="0.18" stroke-width="1.5"/>
+    <ellipse cx="1470" cy="360" rx="44" ry="17" stroke-opacity="0.22" stroke-width="1.5"/>
+    <ellipse cx="1470" cy="360" rx="88" ry="33" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+
+  <!-- Punggung & sirip lele memecah permukaan -->
+  <path d="M1075 578 C1125 522 1245 512 1330 556 C1250 534 1145 540 1075 578 Z" fill="#262b1c" fill-opacity="0.92"/>
+  <path d="M1160 540 C1188 512 1226 505 1258 520 C1224 518 1188 526 1160 540 Z" fill="#262b1c" fill-opacity="0.9"/>
+  <g stroke="#262b1c" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M1330 556 C1364 546 1392 552 1412 566"/>
+    <path d="M1332 566 C1368 572 1394 586 1408 604"/>
+  </g>
+
+  <path d="M760 652 C795 618 875 612 930 640 C880 626 815 628 760 652 Z" fill="#262b1c" fill-opacity="0.75"/>
+  <ellipse cx="938" cy="644" rx="15" ry="6" fill="#1f2417" fill-opacity="0.8"/>
+
+  <!-- Bayangan lele di bawah permukaan -->
+  <g fill="#333a24">
+    <ellipse cx="700" cy="772" rx="150" ry="34" fill-opacity="0.35" transform="rotate(-6 700 772)"/>
+    <ellipse cx="1180" cy="806" rx="190" ry="42" fill-opacity="0.3"/>
+    <ellipse cx="1455" cy="702" rx="120" ry="28" fill-opacity="0.25" transform="rotate(8 1455 702)"/>
+    <ellipse cx="420" cy="844" rx="160" ry="36" fill-opacity="0.22"/>
+  </g>
+
+  <!-- Pelet beterbangan di permukaan -->
+  <g>
+    <circle cx="1105" cy="618" r="5" fill="#b45309" fill-opacity="0.9"/>
+    <circle cx="1268" cy="600" r="4.5" fill="#d97706" fill-opacity="0.85"/>
+    <circle cx="1348" cy="648" r="5" fill="#b45309" fill-opacity="0.8"/>
+    <circle cx="1042" cy="546" r="4" fill="#d97706" fill-opacity="0.8"/>
+    <circle cx="1428" cy="562" r="4.5" fill="#b45309" fill-opacity="0.75"/>
+    <circle cx="962" cy="606" r="4" fill="#d97706" fill-opacity="0.7"/>
+    <circle cx="1512" cy="676" r="5" fill="#b45309" fill-opacity="0.65"/>
+    <circle cx="874" cy="694" r="4" fill="#d97706" fill-opacity="0.6"/>
+    <circle cx="640" cy="742" r="4" fill="#b45309" fill-opacity="0.5"/>
+    <circle cx="1210" cy="704" r="4" fill="#d97706" fill-opacity="0.6"/>
+  </g>
+
+  <!-- Buih halus di sekitar riak -->
+  <g fill="#f7f4ee">
+    <circle cx="1148" cy="556" r="2.5" fill-opacity="0.6"/>
+    <circle cx="1244" cy="578" r="2" fill-opacity="0.5"/>
+    <circle cx="1096" cy="592" r="2" fill-opacity="0.45"/>
+    <circle cx="1318" cy="596" r="2.5" fill-opacity="0.4"/>
+    <circle cx="842" cy="660" r="2" fill-opacity="0.4"/>
+  </g>
+</svg>
